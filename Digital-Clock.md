@@ -14,4 +14,4 @@ The property expects a [BCP 47 language tag](https://en.wikipedia.org/wiki/IETF_
 | `th‑TH‑u‑nu‑thai‑hc‑h12` | 08:35:49 PM | ๐๘:๓๕:๔๙ หลัง&#8288;เที่ยง | Use the default time format of the Thai language as used in Thailand, with thai numerals (`nu‑thai`) and a 12-hour cycle (`hc‑h12`). |
 | `bn‑IN‑u‑hc‑h24` | 08:35:49 PM | ২০:৩৫:৪৯ | Use the default time format for the Bengali language as used in India, with a 24-hour cycle. |
 
-<ins><strong>Note</strong></ins>: The language tags used above contain non-breaking hyphens instead of regular hyphens, so they won't work if you copy‑paste them.
+<ins><strong>Note</strong></ins>: The language tags used above contain special characters that help with formatting; they won't work if you copy-paste them.
