@@ -1,4 +1,4 @@
-### The `Locale` property
+### <u>Locale</u>
 
 In the most common scenario you won't need to use this, since the `Show Seconds` and `24H` properties will be enough to adjust the formatting of the clock's time to your liking. If you want the clock to use a different numeral system, e.g. thai numerals (๖๙), that's when the `Locale` property is necessary.
 
